@@ -1,0 +1,8 @@
+{
+    "name": "shopsphere-by-art",
+    "compatibility_date": "2026-12-18",
+    "assets": {
+      "directory": "./build/web"
+    }
+}
+  
